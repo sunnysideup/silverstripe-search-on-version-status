@@ -3,8 +3,8 @@ You can use it like this:
 ```php
 
 
-use Sunnnysideup\SearchOnVersionStatus\Forms\PublishedStateDropdown;
-use Sunnnysideup\SearchOnVersionStatus\Search\IsPublishedFilter;
+use Sunnysideup\SearchOnVersionStatus\Forms\PublishedStateDropdown;
+use Sunnysideup\SearchOnVersionStatus\Search\IsPublishedFilter;
 
 class MyDataObject extends DataObject 
 {
@@ -18,3 +18,8 @@ class MyDataObject extends DataObject
 
 }
 ```
+
+## Outstanding issues (Silverstripe 6 review)
+
+- src/Search/IsPublishedFilter.php: excludeOne() uses MATCH ... AGAINST, which is not meaningful for version status (minor).
+- src/Search/IsPublishedFilter.php: MODIFIED and PUBLISHED_CLEAN load every record into memory, which is slow on large tables (minor).

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Sunnnysideup\SearchOnVersionStatus\Forms;
+namespace Sunnysideup\SearchOnVersionStatus\Forms;
 
 use Override;
 use SilverStripe\Forms\DropdownField;
