@@ -1,6 +1,6 @@
 <?php
 
-namespace Sunnnysideup\SearchOnVersionStatus\Search;
+namespace Sunnysideup\SearchOnVersionStatus\Search;
 
 use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\DataQuery;
